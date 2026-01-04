@@ -1,0 +1,15 @@
+{
+  "originHash" : "30f69d51d7435f48666dc0fd51fa3e5c1e2cf03fd53f2a393fd586e3c035f04b",
+  "pins" : [
+    {
+      "identity" : "microsoft-authentication-library-for-objc",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AzureAD/microsoft-authentication-library-for-objc",
+      "state" : {
+        "revision" : "09c275ada2236a834b981f6a4d5ecb491b576d6c",
+        "version" : "2.7.0"
+      }
+    }
+  ],
+  "version" : 3
+}
